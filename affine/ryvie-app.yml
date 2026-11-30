@@ -4,7 +4,7 @@ name: Affine
 category:
   fr: Productivité
   en: Productivity
-version: 0.26.3
+version: 0.27.4
 buildId: 22
 port: 3015
 description:

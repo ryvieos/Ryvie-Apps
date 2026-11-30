@@ -4,7 +4,7 @@ name: memos
 category:
   fr: Productivité
   en: Productivity
-version: 0.26.1
+version: 26.11.3
 buildId: 12
 port: 3016
 description:

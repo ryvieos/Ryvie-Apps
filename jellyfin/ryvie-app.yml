@@ -4,7 +4,7 @@ category:
   fr: multimédia
   en: multimedia
 name: jellyfin
-version: 10.11.8
+version: 12.4
 buildId: 7
 port:
   - 8096

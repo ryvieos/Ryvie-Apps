@@ -4,7 +4,7 @@ category:
   fr: IA
   en: AI
 name: OpenClaw
-version: 2026.6.11
+version: 2026.11.12
 buildId: 4
 port: 8789
 description:

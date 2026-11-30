@@ -45,7 +45,7 @@ pgid="$(stat -c '%g' /data 2>/dev/null || echo 1000)"
 cat > "$TWENTY_DIR/.env" << ENVEOF
 # Généré automatiquement par install.sh — ne pas modifier
 LOCAL_IP=${lan_ip}
-TAG=v2.14.0
+TAG=v2.65.0
 SERVER_URL=${server_url}
 ENCRYPTION_KEY=${enc_key}
 APP_SECRET=${app_secret}

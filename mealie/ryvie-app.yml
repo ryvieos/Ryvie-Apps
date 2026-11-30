@@ -4,7 +4,7 @@ name: Mealie
 category:
   fr: Planificateurs
   en: Planners
-version: 3.14.0
+version: 3.31.0
 buildId: 10
 port: 9091
 description:

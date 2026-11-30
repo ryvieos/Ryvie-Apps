@@ -14,7 +14,7 @@ services:
     command: chown -R ${PUID:-1000}:${PGID:-1000} /local-storage
 
   server:
-    image: twentycrm/twenty:${TAG:-v2.14.0}
+    image: twentycrm/twenty:${TAG:-v2.65.0}
     container_name: app-twenty
     # Tourne avec l'UID propriétaire du bind-mount (cf. init-permissions).
     user: "${PUID:-1000}:${PGID:-1000}"
@@ -60,7 +60,7 @@ services:
       - ryvie-ai
 
   worker:
-    image: twentycrm/twenty:${TAG:-v2.14.0}
+    image: twentycrm/twenty:${TAG:-v2.65.0}
     container_name: app-twenty-worker
     # Même UID que le server (partage le bind-mount ./server-local-data).
     user: "${PUID:-1000}:${PGID:-1000}"
