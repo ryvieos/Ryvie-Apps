@@ -7,8 +7,8 @@
       "fr": "Productivité",
       "en": "Productivity"
     },
-    "version": "0.26.3",
-    "buildId": 22,
+    "version": "0.27.4",
+    "buildId": 23,
     "port": 3015,
     "description": {
       "fr": "AFFiNE est une application open-source moderne de prise de notes et de gestion des connaissances, conçue pour remplacer les outils traditionnels de productivité. Elle combine documents, tableaux, blocs de texte et organisation visuelle dans un espace de travail unique, flexible et intuitif.\nPensée pour les individus comme pour les équipes, AFFiNE permet de structurer, relier et faire évoluer vos idées librement, en ligne ou hors ligne. Vos données restent sous votre contrôle grâce à une approche open-source et respectueuse de la vie privée.\nFonctionnalités clés :\n- Prise de notes par blocs (texte, listes, tableaux, etc.)\n- Organisation visuelle et liens entre contenus\n- Travail hors ligne avec synchronisation\n- Collaboration en temps réel\n- Données locales et contrôle total de la confidentialité\n- Projet open-source, transparent et extensible\nAFFiNE est l’outil idéal pour la prise de notes, la gestion de projets, la recherche ou le brainstorming.",
@@ -60,8 +60,8 @@
       "en": "Productivity"
     },
     "name": "docuseal",
-    "version": "2.4.4",
-    "buildId": 31,
+    "version": "3.4.1",
+    "buildId": 32,
     "port": 3020,
     "description": {
       "fr": "DocuSeal est une application open-source de signature électronique et de gestion de documents, conçue pour simplifier la validation, le partage et la signature de fichiers en toute sécurité.\nPensée pour les particuliers comme pour les équipes, DocuSeal permet de signer des documents légalement, de suivre leur statut en temps réel et de garder un contrôle total sur vos données grâce à une approche respectueuse de la vie privée.\nFonctionnalités clés :\nSignature électronique simple et sécurisée\nGestion et suivi des documents signés\nFlux de validation clairs et efficaces\nHébergement autonome possible (self-hosted)\nRespect de la confidentialité et conformité\nProjet open-source, transparent et évolutif",
@@ -131,8 +131,8 @@
       "en": "AI"
     },
     "name": "Hermes",
-    "version": "0.51.430",
-    "buildId": 5,
+    "version": "0.23.5",
+    "buildId": 6,
     "port": 9119,
     "description": {
       "fr": "Hermes est un agent IA auto-améliorant (développé par Nous Research) accompagné de son interface web. Contrairement à un simple chatbot, Hermes possède une boucle d'apprentissage : il crée des compétences à partir de son expérience, les affine au fil de l'usage, mémorise les connaissances importantes, recherche dans ses conversations passées et construit une compréhension de plus en plus fine de vos besoins au fil des sessions.\nL'interface web vous donne une parité quasi totale avec l'agent en ligne de commande, accessible depuis votre navigateur ou votre mobile :\n- Chat en streaming (réponses en temps réel)\n- Sessions persistantes avec recherche, archivage et organisation par projet\n- Navigateur de fichiers de l'espace de travail avec aperçu\n- Planification de tâches récurrentes (cron)\n- Support multi-fournisseurs (OpenAI, Anthropic, Google, OpenRouter…)\n- Saisie vocale et design adapté au mobile\nVos données et votre mémoire restent hébergées localement sur votre Ryvie.",
@@ -187,8 +187,8 @@
       "en": "Smart Home"
     },
     "name": "Home Assistant",
-    "version": 2026.7,
-    "buildId": 1,
+    "version": "2026.11.3",
+    "buildId": 2,
     "port": 8123,
     "description": {
       "fr": "Home Assistant est la plateforme de domotique open-source la plus populaire, entièrement auto-hébergée sur votre Ryvie.\nCentralisez et automatisez tous vos objets connectés (lumières, thermostats, caméras, capteurs, prises…) depuis une seule interface, sans dépendre du cloud d'un fabricant. Vos données restent chez vous.\nCe que vous pouvez faire avec Home Assistant :\n- Piloter des milliers d'appareils compatibles depuis une interface unique\n- Créer des automatisations puissantes (scènes, scripts, déclencheurs)\n- Suivre votre consommation d'énergie\n- Recevoir des notifications et surveiller votre maison à distance\n- Garder le contrôle total de vos données, en local et sans abonnement\nHome Assistant est open-source, respectueux de votre vie privée et fonctionne sans le cloud.",
@@ -234,8 +234,8 @@
       "en": "multimedia"
     },
     "name": "jellyfin",
-    "version": "10.11.8",
-    "buildId": 7,
+    "version": 12.4,
+    "buildId": 8,
     "port": [
       8096
     ],
@@ -354,8 +354,8 @@
       "fr": "Organisation",
       "en": "Organization"
     },
-    "version": "2.14.0",
-    "buildId": 6,
+    "version": "2.17.0",
+    "buildId": 7,
     "port": 3028,
     "description": {
       "fr": "Linkwarden vous permet d’enregistrer, d’organiser et de conserver vos liens importants en un seul endroit sécurisé.\nGardez vos articles, outils et ressources sans craindre les liens cassés ou les contenus supprimés. Linkwarden sauvegarde une copie des pages enregistrées afin que vous puissiez y accéder à tout moment, même si le site d’origine change ou disparaît.\nConçu avec une approche respectueuse de la vie privée, Linkwarden vous aide à créer simplement votre bibliothèque personnelle de connaissances.\nCe que vous pouvez faire avec Linkwarden :\n- Enregistrer et organiser vos liens facilement\n- Accéder à vos contenus à tout moment\n- Conserver une copie des pages sauvegardées\n- Rechercher et gérer votre collection de liens\n- Garder le contrôle de vos données",
@@ -391,8 +391,8 @@
       "fr": "Planificateurs",
       "en": "Planners"
     },
-    "version": "3.14.0",
-    "buildId": 10,
+    "version": "3.31.0",
+    "buildId": 11,
     "port": 9091,
     "description": {
       "fr": "Mealie simplifie la gestion des recettes et la planification des repas au quotidien.\nEnregistrez vos recettes préférées, planifiez vos menus de la semaine et générez automatiquement vos listes de courses. Que vous cuisiniez souvent ou occasionnellement, Mealie vous aide à gagner du temps et à mieux vous organiser.\nToutes vos recettes sont centralisées, faciles à retrouver et à adapter selon vos envies.\nCe que vous pouvez faire avec Mealie :\n- Enregistrer et organiser vos recettes\n- Planifier les repas de la semaine\n- Générer automatiquement des listes de courses\n- Gérer votre collection de recettes\n- Cuisiner plus sereinement au quotidien",
@@ -457,8 +457,8 @@
       "fr": "Productivité",
       "en": "Productivity"
     },
-    "version": "0.26.1",
-    "buildId": 12,
+    "version": "26.11.3",
+    "buildId": 13,
     "port": 3016,
     "description": {
       "fr": "Memos vous permet de capturer, organiser et retrouver vos idées à tout moment.\nPrenez rapidement des notes, des rappels ou des idées et gardez-les bien organisées en un seul endroit. Que ce soit pour le travail, les études ou vos projets personnels, Memos vous aide à ne rien oublier et à rester productif.\nCe que vous pouvez faire avec Memos :\n- Prendre des notes et idées rapidement\n- Organiser vos pensées facilement\n- Accéder à vos notes où que vous soyez\n- Suivre vos tâches, rappels et projets\nMemos est simple, rapide et fiable — votre carnet numérique personnel.",
@@ -505,8 +505,8 @@
       "en": "Automation"
     },
     "name": "n8n",
-    "version": "2.17.1",
-    "buildId": 18,
+    "version": "2.49.9",
+    "buildId": 19,
     "description": {
       "fr": "n8n vous permet d’automatiser vos flux de travail et de connecter vos applications facilement.\nCréez des processus automatisés sans coder, que ce soit pour des tâches simples comme transférer des données entre apps ou pour des workflows complexes impliquant plusieurs services. Avec n8n, vous gagnez du temps, réduisez les tâches répétitives et gardez un contrôle total sur vos données.\nCe que vous pouvez faire avec n8n :\n- Automatiser les tâches entre applications et services\n- Créer des workflows personnalisés sans coder\n- Connecter plus de 200 applications et services\n- Exécuter vos workflows de manière sécurisée sur votre infrastructure\n- Gagner du temps et améliorer votre productivité\nn8n est un outil d’automatisation open-source puissant et flexible pour tous.",
       "en": "n8n lets you automate your workflows and connect your applications easily.\nCreate automated processes without coding, whether for simple tasks like transferring data between apps or complex workflows involving multiple services. With n8n, you save time, reduce repetitive tasks, and keep full control over your data.\nWhat you can do with n8n:\n- Automate tasks between applications and services\n- Create customized workflows without coding\n- Connect more than 200 applications and services\n- Execute your workflows securely on your infrastructure\n- Save time and improve your productivity\nn8n is a powerful and flexible open-source automation tool for everyone."
@@ -572,8 +572,8 @@
       "en": "Productivity"
     },
     "name": "open-notebook",
-    "version": "1.8.4",
-    "buildId": 12,
+    "version": "1.16.0",
+    "buildId": 13,
     "description": {
       "fr": "Open Notebook est votre carnet numérique personnel pour capturer idées, notes et recherches au même endroit.\nOrganisez vos pensées, suivez vos projets et accédez à vos notes où que vous soyez. Que ce soit pour les études, le travail ou vos projets personnels, Open Notebook vous aide à rester productif et concentré.\nCe que vous pouvez faire avec Open Notebook :\n- Prendre des notes rapidement et facilement\n- Organiser vos idées et projets\n- Accéder à votre carnet où que vous soyez\n- Suivre vos recherches, tâches et rappels\nOpen Notebook est simple, flexible et open-source — vos idées restent sous votre contrôle.",
       "en": "Open Notebook is your personal digital notebook to capture ideas, notes, and research all in one place.\nOrganize your thoughts, track your projects, and access your notes wherever you are. Whether for study, work, or personal projects, Open Notebook helps you stay productive and focused.\nWhat you can do with Open Notebook:\n- Take notes quickly and easily\n- Organize your ideas and projects\n- Access your notebook wherever you are\n- Track your research, tasks, and reminders\nOpen Notebook is simple, flexible, and open-source — your ideas remain under your control."
@@ -614,8 +614,8 @@
       "en": "AI"
     },
     "name": "OpenClaw",
-    "version": "2026.6.11",
-    "buildId": 4,
+    "version": "2026.11.12",
+    "buildId": 5,
     "port": 8789,
     "description": {
       "fr": "OpenClaw est votre agent IA personnel, auto-hébergé sur votre Ryvie.\nContrairement à un simple chatbot, OpenClaw agit : il exécute des tâches, gère des fichiers, se connecte à vos messageries (Telegram, Discord, Slack…) et peut vous alerter de lui-même. Tout tourne sur votre matériel, vos données restent chez vous.\nCe que vous pouvez faire avec OpenClaw :\n- Déléguer des tâches à un agent IA autonome\n- Le connecter à vos applications de messagerie\n- Brancher le fournisseur IA de votre choix (dont le point IA central de votre Ryvie)\n- Garder le contrôle total : tout est local, aucune donnée envoyée à un tiers\nOpenClaw est open-source et respectueux de votre vie privée.",
@@ -834,8 +834,8 @@
       "en": "Productivity"
     },
     "name": "Twenty CRM",
-    "version": "2.14.0",
-    "buildId": 7,
+    "version": "2.65.0",
+    "buildId": 8,
     "port": 3030,
     "description": {
       "fr": "Twenty est un CRM open-source et moderne, alternative auto-hébergée à Salesforce.\nGérez vos contacts, entreprises, opportunités et pipelines de vente depuis une interface rapide et personnalisable, tout en gardant le contrôle total de vos données.\nCe que vous pouvez faire avec Twenty :\n- Suivre contacts, entreprises et opportunités\n- Personnaliser vos objets, champs et vues\n- Visualiser vos pipelines de vente (vue kanban/table)\n- Collaborer en équipe sur un espace de travail partagé\n- Héberger vos données chez vous, sans dépendre d'un cloud tiers\nTwenty est un CRM puissant, flexible et respectueux de la vie privée.",
@@ -884,8 +884,8 @@
       "fr": "Sécurité",
       "en": "Security"
     },
-    "version": "1.35.7",
-    "buildId": 16,
+    "version": "1.37.5",
+    "buildId": 17,
     "port": 3024,
     "description": {
       "fr": "Vaultwarden sécurise tous vos mots de passe et informations sensibles en un seul endroit.\nEnregistrez, organisez et accédez facilement à vos identifiants, notes sécurisées et autres données privées. Avec Vaultwarden, vous gardez le contrôle total de vos informations — sans publicité, sans suivi et entièrement open-source. Accédez à votre coffre depuis tous vos appareils, où que vous soyez, en toute sécurité.\nCe que vous pouvez faire avec Vaultwarden :\n- Stocker et gérer vos mots de passe en toute sécurité\n- Enregistrer vos notes et informations sensibles\n- Accéder à votre coffre depuis tous vos appareils\n- Protéger vos données grâce au chiffrement de bout en bout\n- Garder le contrôle total de vos informations privées\nVaultwarden est une solution simple, sécurisée et open-source pour gérer votre vie numérique.",
