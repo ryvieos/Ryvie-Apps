@@ -721,8 +721,8 @@
       "en": "Storage"
     },
     "name": "rDrive",
-    "version": "0.0.7",
-    "buildId": 38,
+    "version": "0.0.8",
+    "buildId": 39,
     "port": 3010,
     "sso": true,
     "description": {
