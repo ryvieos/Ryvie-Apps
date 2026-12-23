@@ -1,7 +1,7 @@
 services:
   rtransfer:
     container_name: app-rtransfer
-    image: julescloud/rtransfer:v0.0.1
+    image: julescloud/rtransfer:v0.1.0
     restart: unless-stopped
     ports:
       - 3011:3000
